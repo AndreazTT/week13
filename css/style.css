@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --primary-color: #333333;
+    --figma-bg: #F3F3F5;
+    --figma-pink: #C59393;
+    --muted-grey: #7D6F6F;
+    --linkedin-blue: #0A66C2; 
+    --email-orange: #D46A45;  
+    --heading-font: "Playfair Display", serif;
+    --body-font: "Roboto", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--figma-bg);
+    font-family: var(--body-font);
+    color: var(--primary-color);
+}
+
+.container {
+    width: 100%;
+    max-width: 850px;
+    margin: 2rem auto;
+    background-color: white;
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+
+.cv-header {
+    display: flex;
+    width: 100%;
+    background-color: var(--figma-pink);
+    min-height: 400px;
+}
+
+.header-content {
+    flex: 1.2;
+    padding: 3.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.cv-label {
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+header h1 {
+    font-family: var(--heading-font);
+    font-size: 3.5rem;
+    margin-bottom: 2rem;
+}
+
+.quick-info p {
+    margin-bottom: 0.8rem; 
+    font-size: 1.1rem;
+    font-weight: 300;
+}
+
+.social-icons-row {
+    display: flex;
+    gap: 1.2rem;
+    margin-top: 2.5rem;
+}
+
+.icon-wrapper {
+    width: 45px;
+    height: 45px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: transform 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.icon-wrapper:hover {
+    transform: translateY(-3px);
+}
+
+.icon-wrapper.link { color: var(--muted-grey); }
+.icon-wrapper.linkedin { color: var(--linkedin-blue); }
+.icon-wrapper.email { color: var(--email-orange); }
+
+.profile-image-container {
+    flex: 1;
+}
+
+.profile-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.main {
+    padding: 4rem;
+}
+
+.main-title {
+    font-family: var(--heading-font);
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.description, .recommendation, .about-me, .conclusion, .contacts-section {
+    margin-bottom: 3.5rem;
+}
+
+.recommendation-text {
+    font-size: 1.1rem;
+    border-left: 3px solid #ddd;
+    padding-left: 1.5rem;
+    line-height: 1.7;
+}
+
+.about-me {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.section-subtitle {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    text-transform: capitalize;
+}
+
+.education-list, .experience-list {
+    list-style: none;
+}
+
+.task-list {
+    padding-left: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+.contacts-section p {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+footer {
+    padding: 2rem 0;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--muted-grey);
+    border-top: 1px solid #eee;
+}
